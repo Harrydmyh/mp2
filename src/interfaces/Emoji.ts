@@ -1,14 +1,7 @@
-export interface Thumbnail {
-    lqip: string;
-    width: number;
-    height: number;
-    alt: string;
-}
-
-export interface Artwork {
-    id: number;
-    title: string;
-    thumbnail: Thumbnail;
-    date_display: string;
-    artist_display: string;
+export interface Emoji {
+    name: string;
+    group: string;
+    category: string;
+    htmlCode: string[];
+    unicode: string[];
 }
